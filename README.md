@@ -1,16 +1,20 @@
 # 🚗 CarPriceMA — Used Car Price Prediction in Morocco
 
-\<p align="center">
-&#x20; \<strong>An End-to-End Machine Learning Web Application for Moroccan Used-Car Price Estimation\</strong>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-Scikit--learn-orange?logo=scikitlearn](https://img.shields.io/badge/Machine_Learning-Scikit--learn-orange?logo=scikitlearn)" alt="Machine Learning"/>
-&#x20; \<img src="[https://img.shields.io/badge/XGBoost-Model-red](https://img.shields.io/badge/XGBoost-Model-red)" alt="XGBoost"/>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-Web_Framework-black?logo=flask](https://img.shields.io/badge/Flask-Web_Framework-black?logo=flask)" alt="Flask"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" alt="Status"/>
-\</p>
+**An End-to-End Machine Learning Web Application for Moroccan Used-Car Price Estimation**
+
+</div>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Scikit--learn-orange?logo=scikit-learn)
+![XGBoost](https://img.shields.io/badge/XGBoost-Model-red)
+![Flask](https://img.shields.io/badge/Flask-Web_Framework-black?logo=flask)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+</div>
 
 ---
 
@@ -314,4 +318,10 @@ Morocco
 
 ---
 
-\<p align="center">   \<strong>CarPriceMA — Turning Vehicle Data into Intelligent Price Estimations 🚗\</strong> \</p>
+---
+
+<div align="center">
+
+**CarPriceMA — Turning Vehicle Data into Intelligent Price Estimations 🚗**
+
+</div>
